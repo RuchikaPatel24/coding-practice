@@ -1,0 +1,114 @@
+:root {
+  --color-cake:    #c0622a;
+  --color-bulk:    #2a6ac0;
+  --color-allergy: #2a9c4e;
+  --color-other:   #7a6ac0;
+}
+
+.admin-badge {
+  background: #c0622a;
+  color: white;
+  font-size: 0.65rem;
+  font-weight: bold;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  vertical-align: middle;
+  margin-left: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 2rem 0 1.5rem;
+  gap: 1rem;
+}
+
+.admin-header h2 {
+  margin: 0 0 0.25rem;
+}
+
+.muted {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.empty-state {
+  background: white;
+  border-radius: 1rem;
+  padding: 3rem;
+  text-align: center;
+  color: #888;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+}
+
+.inquiry-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.07);
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+}
+
+.inquiry-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid #f0e8e0;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.inquiry-card-header strong {
+  font-size: 1.05rem;
+  margin-right: 0.5rem;
+}
+
+.type-badge {
+  display: inline-block;
+  color: white;
+  font-size: 0.72rem;
+  font-weight: bold;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  vertical-align: middle;
+}
+
+.inquiry-card-body {
+  padding: 1.25rem 1.5rem;
+}
+
+.inquiry-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  font-size: 0.92rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.inquiry-message p {
+  margin: 0.35rem 0 0;
+  background: #f8f5f1;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  white-space: pre-wrap;
+  color: #3a2a1f;
+}
+
+@media (max-width: 600px) {
+  .admin-header {
+    flex-direction: column;
+  }
+  .inquiry-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

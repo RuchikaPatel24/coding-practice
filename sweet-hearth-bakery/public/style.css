@@ -1,0 +1,256 @@
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #f8f5f1;
+  color: #3a2a1f;
+}
+
+/* Hero */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 4rem 0;
+}
+
+.hero img {
+  border-radius: 1rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  width: 100%;
+  object-fit: cover;
+  max-height: 420px;
+}
+
+/* Product grid */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 1rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.product-card-body {
+  padding: 1.25rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-card-body h4 {
+  margin: 0 0 0.4rem;
+}
+
+.product-card-body p {
+  font-size: 0.9rem;
+  color: #6b5a50;
+  flex: 1;
+  margin-bottom: 1rem;
+}
+
+.product-price {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: #c0622a;
+  margin-bottom: 0.75rem;
+}
+
+.qty-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.qty-row button {
+  padding: 0.3rem 0.75rem;
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.qty-display {
+  min-width: 1.5rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Cart */
+#cart-section {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #f0e8e0;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+/* Success page */
+.success-card {
+  background: white;
+  border-radius: 1.5rem;
+  padding: 3rem;
+  max-width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+/* Contact / Special Orders form */
+.contact-card {
+  background: white;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+  max-width: 760px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.contact-success-msg {
+  background: #edf7ed;
+  border: 1px solid #a3d9a5;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  color: #2d6a2f;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+/* Nav brand link */
+a.brand, a.brand:visited {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Active nav link */
+nav a[aria-current="page"] {
+  color: #c0622a;
+  font-weight: bold;
+}
+
+/* Home link cards */
+.card-link {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.15s, box-shadow 0.15s;
+  display: block;
+}
+.card-link:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.13);
+  color: inherit;
+}
+.card-link h3 {
+  margin: 0.5rem 0 0.4rem;
+  color: #c0622a;
+}
+
+/* About page */
+.page-hero-img {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 1rem;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+  margin-bottom: 2rem;
+}
+
+.about-section {
+  max-width: 680px;
+  margin-bottom: 2rem;
+}
+
+/* Photo gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 220px;
+  gap: 0.75rem;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.gallery-item.gallery-large {
+  grid-column: span 2;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+  display: block;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.55));
+  color: white;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 1.5rem 0.85rem 0.65rem;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.gallery-item:hover .gallery-caption {
+  opacity: 1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+  .gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 160px;
+  }
+  .gallery-item.gallery-large {
+    grid-column: span 2;
+  }
+}

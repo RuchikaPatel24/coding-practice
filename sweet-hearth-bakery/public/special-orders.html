@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Special Orders — Sweet Hearth Bakery</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="container-fluid">
+    <ul>
+      <li><a href="/" class="brand"><strong>Sweet Hearth Bakery</strong></a></li>
+    </ul>
+    <ul>
+      <li><a href="/about.html">About</a></li>
+      <li><a href="/order.html">Order</a></li>
+      <li><a href="/special-orders.html" aria-current="page">Special Orders</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <hgroup style="margin: 2.5rem 0 1.5rem;">
+      <h1>Special Orders &amp; Custom Requests</h1>
+      <h2>Custom cakes, bulk orders, catering, and dietary requests.</h2>
+    </hgroup>
+
+    <div class="contact-card">
+      <form id="contact-form">
+        <div class="form-row">
+          <label for="cf-name">Your Name
+            <input type="text" id="cf-name" name="name" placeholder="Jane Smith" required />
+          </label>
+          <label for="cf-email">Email Address
+            <input type="email" id="cf-email" name="email" placeholder="jane@example.com" required />
+          </label>
+        </div>
+        <label for="cf-phone">Phone Number (optional)
+          <input type="tel" id="cf-phone" name="phone" placeholder="+1 555 000 0000" />
+        </label>
+        <label for="cf-type">Request Type
+          <select id="cf-type" name="type" required>
+            <option value="" disabled selected>Select a request type…</option>
+            <option value="custom-cake">Custom Cake</option>
+            <option value="bulk-order">Bulk / Catering Order</option>
+            <option value="allergy">Allergy / Dietary Request</option>
+            <option value="other">Other</option>
+          </select>
+        </label>
+        <label for="cf-date">Required By Date (optional)
+          <input type="date" id="cf-date" name="date" />
+        </label>
+        <label for="cf-message">Your Message
+          <textarea id="cf-message" name="message" rows="5" placeholder="Describe your request, flavour preferences, serving size, etc." required></textarea>
+        </label>
+        <button type="submit" id="contact-submit">Send Request</button>
+      </form>
+      <div id="contact-success" style="display:none;" class="contact-success-msg">
+        <strong>Message sent!</strong> We'll be in touch within 1 business day.
+      </div>
+    </div>
+  </main>
+
+  <footer class="container">
+    <hr />
+    <p><strong>Sweet Hearth Bakery</strong> · 123 Maple Street · Open Tue–Sun 7am–6pm</p>
+    <p>© 2026 Sweet Hearth Bakery. All rights reserved.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Sweet Hearth Bakery</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@1/css/pico.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <nav class="container-fluid">
+    <ul>
+      <li><strong>Sweet Hearth Bakery</strong> <span class="admin-badge">Admin</span></li>
+    </ul>
+    <ul>
+      <li>
+        <form method="POST" action="/admin/logout" style="margin:0">
+          <button type="submit" class="outline secondary" style="margin:0;padding:0.3rem 0.9rem;font-size:0.85rem;">Sign Out</button>
+        </form>
+      </li>
+      <li><a href="/" class="secondary">← Back to Site</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+    <div class="admin-header">
+      <div>
+        <h2>Special Order Inquiries</h2>
+        <p id="inquiry-count" class="muted">Loading…</p>
+      </div>
+      <button class="outline secondary" onclick="loadInquiries()">Refresh</button>
+    </div>
+
+    <div id="inquiry-list"></div>
+  </main>
+
+  <script src="admin.js"></script>
+</body>
+</html>
